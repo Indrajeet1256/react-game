@@ -1,0 +1,21 @@
+.grid {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	grid-gap: 10px;
+}
+.box {
+	width: 100px;
+	height: 100px;
+	display: inline-grid;
+	place-items: center;
+	border: 2px solid lightblue;
+	color: #fff;
+	font-size: x-large;
+	border-radius: 3px;
+	transition: all 300ms ease-in-out;
+	cursor: pointer;
+}
+
+.box.selected {
+	background-color: lightblue;
+}
